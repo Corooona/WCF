@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiWS", "MiWS\MiWS.csproj", "{268B40CC-DEFA-4657-94A6-9B39279C1A3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClienteWS", "ClienteWS\ClienteWS.csproj", "{39B25337-E8FA-4151-8C02-2CC2E379188A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{268B40CC-DEFA-4657-94A6-9B39279C1A3E} = {268B40CC-DEFA-4657-94A6-9B39279C1A3E}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{268B40CC-DEFA-4657-94A6-9B39279C1A3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{268B40CC-DEFA-4657-94A6-9B39279C1A3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{268B40CC-DEFA-4657-94A6-9B39279C1A3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{268B40CC-DEFA-4657-94A6-9B39279C1A3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39B25337-E8FA-4151-8C02-2CC2E379188A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39B25337-E8FA-4151-8C02-2CC2E379188A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39B25337-E8FA-4151-8C02-2CC2E379188A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39B25337-E8FA-4151-8C02-2CC2E379188A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {589F4723-8BD2-4A29-9DBE-6008E5CD817B}
+	EndGlobalSection
+EndGlobal

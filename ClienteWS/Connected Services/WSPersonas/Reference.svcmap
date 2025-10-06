@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="ddca4e5c-a06f-4975-80d5-a78436df86c4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:61542/WSPersonas.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="WSPersonas.wsdl" MetadataType="Wsdl" ID="d548b9cc-40d8-4520-beaf-5b7439316541" SourceId="1" SourceUrl="http://localhost:61542/WSPersonas.svc?wsdl" />
+    <MetadataFile FileName="WSPersonas.xsd" MetadataType="Schema" ID="e805389d-3511-4160-ad90-bd0b8f7b620b" SourceId="1" SourceUrl="http://localhost:61542/WSPersonas.svc?xsd=xsd2" />
+    <MetadataFile FileName="WSPersonas.disco" MetadataType="Disco" ID="cfc4de20-1882-4331-bd8c-d18b88b21f44" SourceId="1" SourceUrl="http://localhost:61542/WSPersonas.svc?disco" />
+    <MetadataFile FileName="WSPersonas1.xsd" MetadataType="Schema" ID="ee269bec-5758-4967-b8c6-19f0788cb895" SourceId="1" SourceUrl="http://localhost:61542/WSPersonas.svc?xsd=xsd1" />
+    <MetadataFile FileName="WSPersonas2.xsd" MetadataType="Schema" ID="dc29c1db-21b1-4744-8deb-380bbda5ce8e" SourceId="1" SourceUrl="http://localhost:61542/WSPersonas.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
